@@ -1,13 +1,26 @@
 # Portfolio
 
-This repository contains final projects, lab reports, and notes from my coursework in cybersecurity and AI. 
+This repository contains projects demonstrating expertise across cybersecurity, AI systems, and conversational interface design.
 
 ## Contents
 
-### Resume 
-[Aimé Fraser Resume](./AimeFraser_Resume.pdf)
+### Resume
+[Aimé Fraser Resume](./Fraser%20Aime%20Resume.pdf)
 
-I 
+### AI Experience Architecture
+
+#### Marla - Conversational AI for Community Advocacy
+**[View Project →](./marla/)**
+
+Voice and text conversational interface with dual-format logging infrastructure, built for Midway Bluffs Friends (Arkansas lake access advocacy). Real client work demonstrating the Trojan Horse of Benevolence methodology.
+
+**Key Features:**
+- Model-agnostic architecture (Claude/GPT switchable)
+- Dual-format logging (human-readable transcripts + CSV analytics)
+- Voice and text input/output
+- Foundation for scaled conversation analysis
+
+**Tech Stack:** Python, Flask, Anthropic API, OpenAI API, Web Speech API 
 
 ### Level Effect Certified Cyber Defense Professional Certification Capstone Project
 - [Compromised Host Analysis](./Compromised-Host-Analysis.pdf)

@@ -1,0 +1,15 @@
+# Marla Backend Dependencies
+
+# Web framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# AI APIs
+anthropic==0.39.0
+openai==1.54.0
+
+# Utilities (already included in Python, but listing for clarity)
+# - csv (built-in)
+# - json (built-in)
+# - datetime (built-in)
+# - uuid (built-in)

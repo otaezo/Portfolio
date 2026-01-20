@@ -1,0 +1,32 @@
+# API Keys and Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Logs (keep structure, ignore content for privacy)
+logs/transcripts/*.md
+logs/csv/*.csv
+
+# Keep the directories but not the content
+!logs/transcripts/.gitkeep
+!logs/csv/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
